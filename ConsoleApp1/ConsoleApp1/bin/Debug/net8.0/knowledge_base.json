@@ -1,0 +1,106 @@
+{
+  "Question": "Является действующим главой государства?",
+  "YesNode": {
+    "Question": "Это президент России?",
+    "YesNode": {
+      "Question": null,
+      "YesNode": null,
+      "NoNode": null,
+      "Politician": "Владимир Путин"
+    },
+    "NoNode": {
+      "Question": "Это президент США?",
+      "YesNode": {
+        "Question": null,
+        "YesNode": null,
+        "NoNode": null,
+        "Politician": "Джо Байден"
+      },
+      "NoNode": {
+        "Question": "Это президент Франции?",
+        "YesNode": {
+          "Question": null,
+          "YesNode": null,
+          "NoNode": null,
+          "Politician": "Эмманюэль Макрон"
+        },
+        "NoNode": {
+          "Question": "Это президент Турции?",
+          "YesNode": {
+            "Question": null,
+            "YesNode": null,
+            "NoNode": null,
+            "Politician": "Реджеп Тайип Эрдоган"
+          },
+          "NoNode": {
+            "Question": null,
+            "YesNode": null,
+            "NoNode": null,
+            "Politician": "Владимир Зеленский"
+          },
+          "Politician": null
+        },
+        "Politician": null
+      },
+      "Politician": null
+    },
+    "Politician": null
+  },
+  "NoNode": {
+    "Question": "Это историческая личность?",
+    "YesNode": {
+      "Question": "Был лидером СССР?",
+      "YesNode": {
+        "Question": "Руководил во время ВОВ?",
+        "YesNode": {
+          "Question": null,
+          "YesNode": null,
+          "NoNode": null,
+          "Politician": "Иосиф Сталин"
+        },
+        "NoNode": {
+          "Question": null,
+          "YesNode": null,
+          "NoNode": null,
+          "Politician": "Никита Хрущёв"
+        },
+        "Politician": null
+      },
+      "NoNode": {
+        "Question": "Это премьер-министр Великобритании?",
+        "YesNode": {
+          "Question": null,
+          "YesNode": null,
+          "NoNode": null,
+          "Politician": "Уинстон Черчилль"
+        },
+        "NoNode": {
+          "Question": null,
+          "YesNode": null,
+          "NoNode": null,
+          "Politician": "Маргарет Тэтчер"
+        },
+        "Politician": null
+      },
+      "Politician": null
+    },
+    "NoNode": {
+      "Question": "Женщина?",
+      "YesNode": {
+        "Question": null,
+        "YesNode": null,
+        "NoNode": null,
+        "Politician": "Ангела Меркель"
+      },
+      "NoNode": {
+        "Question": null,
+        "YesNode": null,
+        "NoNode": null,
+        "Politician": "Дональд Трамп"
+      },
+      "Politician": null
+    },
+    "Politician": null
+  },
+  "Politician": null
+}
